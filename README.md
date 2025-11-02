@@ -1,0 +1,1 @@
+This project is about student management system where all student records are stored in the system other than keeping paper work that can easily be lost be fire, tear of the papers or even misplacement of the records
